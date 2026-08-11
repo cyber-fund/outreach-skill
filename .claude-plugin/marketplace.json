@@ -1,0 +1,19 @@
+{
+  "name": "outreach-plugins",
+  "description": "cyber•Fund outreach skills: turn a LinkedIn profile into a sharp, personalized cold outreach message.",
+  "owner": {
+    "name": "cyber.fund",
+    "url": "https://github.com/cyber-fund"
+  },
+  "plugins": [
+    {
+      "name": "outreach",
+      "source": "./",
+      "description": "Craft a personalized cold outreach message (<300 chars) from a LinkedIn profile. Fetches the profile, extracts specific signals, and drafts a peer-to-peer message with strict ban lists and verification gates.",
+      "version": "1.0.0",
+      "author": {
+        "name": "cyber.fund"
+      }
+    }
+  ]
+}

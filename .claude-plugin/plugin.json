@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "outreach",
+  "displayName": "Outreach",
+  "description": "Craft a personalized cold outreach message (<300 chars) from a LinkedIn profile. Fetches the profile, extracts specific signals, and drafts a peer-to-peer message with strict ban lists and verification gates.",
+  "version": "1.0.0",
+  "author": {
+    "name": "cyber.fund",
+    "url": "https://cyber.fund"
+  },
+  "homepage": "https://github.com/cyber-fund/outreach-skill",
+  "repository": "https://github.com/cyber-fund/outreach-skill",
+  "license": "MIT",
+  "keywords": [
+    "outreach",
+    "linkedin",
+    "cold-outreach",
+    "messaging",
+    "sales",
+    "personalization"
+  ],
+  "metadata": {
+    "category": "outreach"
+  }
+}
